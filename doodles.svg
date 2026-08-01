@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" fill="none" width="600" height="700">
+
+  <!-- ═══════════════════════════════════════════════
+       FLOWING SWOOSH LINES — long arcs crossing canvas
+  ════════════════════════════════════════════════ -->
+
+  <!-- Main sweeping arc from top-right to center-left -->
+  <path d="M 580 40 C 460 120, 340 80, 200 200" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.28"/>
+
+  <!-- Secondary swoosh curving down from right -->
+  <path d="M 600 180 C 520 220, 440 190, 340 280" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.20"/>
+
+  <!-- Long gentle arc from lower-right sweeping up-left -->
+  <path d="M 600 580 C 500 520, 380 500, 240 430" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- Subtle mid-canvas flow line -->
+  <path d="M 560 350 C 480 330, 400 360, 300 340" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.18"/>
+
+  <!-- ═══════════════════════════════════════════════
+       CURVED HAND-DRAWN ARROWS
+  ════════════════════════════════════════════════ -->
+
+  <!-- Arrow 1 — upper right, curving left -->
+  <path d="M 520 90 C 460 100, 390 130, 320 150" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.30"/>
+  <path d="M 320 150 L 334 140 M 320 150 L 330 163" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.30"/>
+
+  <!-- Arrow 2 — mid-right, pointing center-left -->
+  <path d="M 570 300 C 510 290, 450 310, 380 300" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+  <path d="M 380 300 L 393 291 M 380 300 L 391 312" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+
+  <!-- Arrow 3 — lower right, curving inward -->
+  <path d="M 555 540 C 490 520, 420 530, 350 510" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+  <path d="M 350 510 L 364 502 M 350 510 L 362 522" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- ═══════════════════════════════════════════════
+       CIRCULAR SCRIBBLES & LOOSE SPIRALS
+  ════════════════════════════════════════════════ -->
+
+  <!-- Scribble circle — top right -->
+  <path d="M 530 65 C 545 55, 565 58, 570 72 C 575 86, 563 98, 549 96 C 535 94, 526 80, 532 68" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.30"/>
+
+  <!-- Loose spiral — mid right -->
+  <path d="M 590 420 C 598 410, 600 395, 590 388 C 580 381, 568 387, 565 398 C 562 409, 570 420, 582 418" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.26"/>
+
+  <!-- Small scribble — lower area -->
+  <path d="M 460 620 C 472 610, 484 613, 486 625 C 488 637, 476 644, 465 640 C 454 636, 450 624, 458 617" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- ═══════════════════════════════════════════════
+       SMALL ORBITAL / ELLIPSE RINGS
+  ════════════════════════════════════════════════ -->
+
+  <!-- Orbital ring 1 — upper area, tilted -->
+  <ellipse cx="488" cy="130" rx="26" ry="10" stroke="white" stroke-width="1.5" opacity="0.24" transform="rotate(-20 488 130)"/>
+
+  <!-- Orbital ring 2 — lower right, tilted -->
+  <ellipse cx="530" cy="470" rx="22" ry="8" stroke="white" stroke-width="1.5" opacity="0.20" transform="rotate(15 530 470)"/>
+
+  <!-- Small orbit dot on ring 1 -->
+  <circle cx="462" cy="122" r="2" fill="white" opacity="0.30"/>
+
+  <!-- Small orbit dot on ring 2 -->
+  <circle cx="552" cy="465" r="2" fill="white" opacity="0.24"/>
+
+  <!-- ═══════════════════════════════════════════════
+       SPARKLE STARS (four-pointed, thin)
+  ════════════════════════════════════════════════ -->
+
+  <!-- Sparkle 1 — top right region -->
+  <path d="M 560 50 L 560 38 M 560 50 L 560 62 M 560 50 L 548 50 M 560 50 L 572 50" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+  <path d="M 560 50 L 552 42 M 560 50 L 568 58 M 560 50 L 552 58 M 560 50 L 568 42" stroke="white" stroke-width="1" stroke-linecap="round" opacity="0.20"/>
+
+  <!-- Sparkle 2 — mid-right -->
+  <path d="M 598 240 L 598 231 M 598 240 L 598 249 M 598 240 L 589 240 M 598 240 L 607 240" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.28"/>
+
+  <!-- Sparkle 3 — lower right -->
+  <path d="M 574 600 L 574 591 M 574 600 L 574 609 M 574 600 L 565 600 M 574 600 L 583 600" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.24"/>
+
+  <!-- Sparkle 4 — upper mid area -->
+  <path d="M 430 55 L 430 47 M 430 55 L 430 63 M 430 55 L 422 55 M 430 55 L 438 55" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- ═══════════════════════════════════════════════
+       TINY CROSSES / PLUS MARKS
+  ════════════════════════════════════════════════ -->
+
+  <path d="M 500 170 L 500 162 M 500 170 L 500 178 M 496 170 L 504 170" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.30"/>
+  <path d="M 360 240 L 360 233 M 360 240 L 360 247 M 356 240 L 364 240" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+  <path d="M 545 380 L 545 373 M 545 380 L 545 387 M 541 380 L 549 380" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.26"/>
+  <path d="M 420 640 L 420 633 M 420 640 L 420 647 M 416 640 L 424 640" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.20"/>
+  <path d="M 310 490 L 310 483 M 310 490 L 310 497 M 306 490 L 314 490" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.18"/>
+
+  <!-- ═══════════════════════════════════════════════
+       MINIMAL DOTS — scattered sparingly
+  ════════════════════════════════════════════════ -->
+
+  <circle cx="470" cy="200" r="2.5" fill="white" opacity="0.28"/>
+  <circle cx="510" cy="260" r="2" fill="white" opacity="0.22"/>
+  <circle cx="390" cy="320" r="2" fill="white" opacity="0.20"/>
+  <circle cx="580" cy="440" r="2.5" fill="white" opacity="0.26"/>
+  <circle cx="340" cy="560" r="2" fill="white" opacity="0.18"/>
+  <circle cx="490" cy="660" r="2" fill="white" opacity="0.20"/>
+  <circle cx="444" cy="390" r="1.5" fill="white" opacity="0.22"/>
+  <circle cx="600" cy="140" r="2" fill="white" opacity="0.24"/>
+
+  <!-- ═══════════════════════════════════════════════
+       ABSTRACT LOOPS
+  ════════════════════════════════════════════════ -->
+
+  <!-- Loop 1 — upper right -->
+  <path d="M 540 110 C 560 100, 580 115, 575 130 C 570 145, 548 148, 538 135 C 530 124, 540 110, 555 112" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.22"/>
+
+  <!-- Loop 2 — lower right region -->
+  <path d="M 500 580 C 520 570, 540 582, 535 596 C 530 610, 510 612, 502 600 C 495 590, 504 578, 518 580" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.20"/>
+
+  <!-- ═══════════════════════════════════════════════
+       SOFT CURVED PATHS — gentle arcs, no arrows
+  ════════════════════════════════════════════════ -->
+
+  <!-- Gentle arc from upper right — shorter -->
+  <path d="M 600 80 C 570 100, 545 90, 520 108" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.18"/>
+
+  <!-- Soft path — center-right area -->
+  <path d="M 580 320 C 556 308, 534 318, 510 310" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.16"/>
+
+  <!-- Soft path — lower right -->
+  <path d="M 600 640 C 572 628, 548 636, 524 624" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.18"/>
+
+  <!-- Subtle curved accent — mid vertical -->
+  <path d="M 600 460 C 580 450, 565 462, 548 455" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.16"/>
+
+  <!-- ═══════════════════════════════════════════════
+       LIGHTWEIGHT GEOMETRIC ACCENTS
+  ════════════════════════════════════════════════ -->
+
+  <!-- Small open square — upper right -->
+  <rect x="548" y="190" width="14" height="14" stroke="white" stroke-width="1.5" opacity="0.22" rx="1"/>
+
+  <!-- Small triangle — mid right -->
+  <path d="M 580 490 L 592 510 L 568 510 Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" opacity="0.20"/>
+
+  <!-- Tiny open diamond — lower -->
+  <path d="M 450 680 L 458 668 L 466 680 L 458 692 Z" stroke="white" stroke-width="1.5" stroke-linejoin="round" opacity="0.18"/>
+
+  <!-- Small rectangle — upper area -->
+  <rect x="395" y="75" width="18" height="10" stroke="white" stroke-width="1.5" opacity="0.18" rx="1" transform="rotate(-10 395 75)"/>
+
+  <!-- ═══════════════════════════════════════════════
+       EXTRA DELICATE ACCENT DETAILS
+  ════════════════════════════════════════════════ -->
+
+  <!-- Tiny dash cluster — upper right -->
+  <path d="M 490 40 L 502 40" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.24"/>
+  <path d="M 510 44 L 518 44" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.18"/>
+  <path d="M 486 48 L 492 48" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.14"/>
+
+  <!-- Tiny dash cluster — lower right -->
+  <path d="M 540 650 L 552 650" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.20"/>
+  <path d="M 556 655 L 564 655" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.15"/>
+
+  <!-- Dot trail leading left — guides eye toward form -->
+  <circle cx="440" cy="300" r="1.5" fill="white" opacity="0.20"/>
+  <circle cx="410" cy="308" r="1.5" fill="white" opacity="0.16"/>
+  <circle cx="380" cy="314" r="1.5" fill="white" opacity="0.12"/>
+
+</svg>

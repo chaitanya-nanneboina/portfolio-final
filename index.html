@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chaitanya Nanneboina — UI/UX Designer portfolio showcasing design projects, skills, and experience.">
+    <title>Chaitanya Nanneboina | UI/UX Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header" id="mobileHeader">
+        <div class="mobile-header-top">
+            <span class="mobile-name">Chaitanya Nanneboina</span>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="https://drive.google.com/file/d/1f9xon17bwrkuTaLFRqBg1qg2V-YM05Db/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-link external">Resume</a>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <!-- LEFT SIDEBAR — Sticky -->
+        <aside class="sidebar" id="sidebar">
+            <nav class="nav">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="https://drive.google.com/file/d/1f9xon17bwrkuTaLFRqBg1qg2V-YM05Db/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-link external">Resume</a>
+            </nav>
+
+            <h1 class="tagline" id="main-tagline">Designing Digital Experiences<br>That People Love.</h1>
+            <h1 class="tagline" id="projects-tagline" style="display: none;">Here are some projects<br>from my journey.</h1>
+
+            <div class="sidebar-bottom">
+                <div class="avatar" id="sidebar-avatar">
+                    <img src="profile.jpg" alt="Chaitanya Nanneboina" class="profile-img">
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chaitanyadesigner365@gmail.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Email" title="Send Email">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="M22 4L12 13L2 4"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/chaitanya-nanneboina-1624b2383" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn Profile">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.behance.net/chaitanyananneboina" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Behance" title="Behance Portfolio">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988H0V5.021h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zM3 11h3.584c2.508 0 2.906-3-.312-3H3v3zm3.391 3H3v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/chaitu_connects/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram" title="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <circle cx="12" cy="12" r="5"/>
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="sidebar-info" id="sidebar-info">
+                    <h2 class="sidebar-name">Chaitanya Nanneboina</h2>
+                    <p class="sidebar-role">UI/UX Designer</p>
+                    <p class="sidebar-edu">BTech | Computer Science and Engineering</p>
+                </div>
+
+                <div class="sidebar-stats" id="sidebar-stats" style="display: none;">
+                    <div class="stat-card">
+                        <h3>3</h3>
+                        <p>Completed<br>Projects</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>2</h3>
+                        <p>Ongoing Projects</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>1,000+</h3>
+                        <p>Users Reached</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>1 Year</h3>
+                        <p>Design<br>Experience</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- RIGHT CONTENT — SPA Views -->
+        <main class="content" id="content">
+
+            <!-- HOME VIEW -->
+            <div id="home-view" class="view-section active">
+                <section class="section reveal">
+                    <h2 class="section-title">Featured work</h2>
+
+                    <div class="project-card reveal" data-section="motherly-detail">
+                        <div class="project-card-image">
+                            <img src="projects/motherly/motherly main.png" alt="Motherly Project" class="project-card-img" loading="eager" decoding="async">
+                            <div class="project-overlay">
+                                <h3>Motherly - Maternal Health Platform</h3>
+                                <p>Motherly is an all-in-one maternal care platform that simplifies pregnancy, childbirth, and early parenting with trusted healthcare services in one place.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-section="lead101-detail">
+                        <div class="project-card-image">
+                            <img src="projects/lead101/lead 101 main.png" alt="Lead 101 Project" class="project-card-img" loading="lazy" decoding="async">
+                            <div class="project-overlay">
+                                <h3>Lead 101 - CRM web application</h3>
+                                <p>Lead101 is a modern admissions CRM that streamlines student enquiries, admissions, and team collaboration through one intuitive platform.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#projects" class="btn-see-all" data-section="projects">See all projects</a>
+                </section>
+
+                <section class="section reveal">
+                    <h2 class="section-title">Software Skills</h2>
+
+                    <div class="skills-row">
+                        <span class="skill-tag">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" class="skill-icon">
+                            Figma
+                        </span>
+                        <span class="skill-tag">
+                            <img src="https://cdn.worldvectorlogo.com/logos/miro-2.svg" alt="Miro" class="skill-icon">
+                            Miro
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text">Ps</span>
+                            Photoshop
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text fr">Fr</span>
+                            Framer
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text gs">GS</span>
+                            Google Stitch
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text gpt">✦</span>
+                            ChatGPT
+                        </span>
+                        <span class="skill-tag">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D97757" class="skill-icon">
+                                <path d="M12 2L13.8 9.2L20.5 6L15.8 12L20.5 18L13.8 14.8L12 22L10.2 14.8L3.5 18L8.2 12L3.5 6L10.2 9.2L12 2Z"/>
+                            </svg>
+                            Claude
+                        </span>
+                    </div>
+
+                    <h2 class="section-title" style="margin-top: 48px;">Frontend Knowledge</h2>
+
+                    <div class="skills-row">
+                        <span class="skill-tag">
+                            <span class="skill-icon-text html">‹›</span>
+                            HTML
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text css">#</span>
+                            CSS
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text js">JS</span>
+                            JavaScript
+                        </span>
+                        <span class="skill-tag">
+                            <span class="skill-icon-text react">⚛</span>
+                            React (Basics)
+                        </span>
+                        <span class="skill-tag">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="skill-icon">
+                                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" fill="url(#ag-grad)"/>
+                                <defs>
+                                    <linearGradient id="ag-grad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#4285F4"/>
+                                        <stop offset="0.5" stop-color="#9B51E0"/>
+                                        <stop offset="1" stop-color="#E34133"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            Antigravity
+                        </span>
+                    </div>
+
+                    <h2 class="section-title" style="margin-top: 48px;">Experience</h2>
+
+                    <div class="experience-list">
+                        <!-- Experience 1 -->
+                        <div class="experience-item">
+                            <div class="timeline-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                            </div>
+                            <div class="exp-header">
+                                <h3 class="exp-title">UI/UX Designer Intern</h3>
+                                <span class="exp-date">April 2026 – July 2026</span>
+                            </div>
+                            <div class="exp-company">
+                                <span class="company-name">Tectra Technologies</span>
+                                <span class="company-location">Chennai, India</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Designed intuitive user interfaces and seamless user experiences for multiple SaaS and CRM-based web applications.</li>
+                                <li>Created wireframes, user flows, high-fidelity mockups, and interactive prototypes in Figma.</li>
+                                <li>Collaborated with developers and stakeholders to translate business requirements into user-centered solutions.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Experience 2 -->
+                        <div class="experience-item">
+                            <div class="timeline-icon">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 20h9"></path>
+                                    <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                                </svg>
+                            </div>
+                            <div class="exp-header">
+                                <h3 class="exp-title">Graphic Designer & Content Writer</h3>
+                                <span class="exp-date">May 2025 – November 2025</span>
+                            </div>
+                            <div class="exp-company">
+                                <span class="company-name">Hyderabadi Chai Adda</span>
+                                <span class="company-location">Hyderabad, India</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Worked as a Graphic Designer and Social Media Manager for a franchise-based food and beverage brand.</li>
+                                <li>Designed marketing creatives, promotional materials, and social media content while maintaining a consistent brand identity.</li>
+                                <li>Applied design principles such as color theory, typography, composition, and visual hierarchy to create engaging graphics.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section final-section reveal">
+                    <h2 class="section-title final-heading">Every great product starts with a conversation.</h2>
+
+                    <div class="contact-layout">
+
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <!-- Web3Forms hidden fields -->
+                            <input type="hidden" name="access_key" value="ea378f15-7e66-4035-ada7-4648f6a0b2f7">
+                            <input type="hidden" name="subject" value="New Message from Portfolio Contact Form">
+                            <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                            <input type="checkbox" name="botcheck" style="display:none;">
+
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Tell me what I should call you" autocomplete="name">
+                                <span class="field-error" id="nameError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Gmail ID</label>
+                                <input type="email" id="email" name="email" placeholder="Example: name@gmail.com" autocomplete="email">
+                                <span class="field-error" id="emailError"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message / Idea</label>
+                                <textarea id="message" name="message" placeholder="Tell me about your idea, project, or just say hello..." rows="5"></textarea>
+                                <span class="field-error" id="messageError"></span>
+                            </div>
+                            <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+                            <div id="formMessage" class="form-message" style="display:none;"></div>
+                        </form>
+
+                        <!-- Design Playground — right side -->
+                        <div id="design-playground" class="contact-doodles" role="region" aria-label="Design Playground — click components to assemble">
+                            <p class="pg-hint">Click components to assemble</p>
+                        </div>
+
+                    </div>
+                </section>
+                
+                <footer class="footer minimal-footer">
+                    <p class="footer-copy">© 2026 Chaitanya Nanneboina</p>
+                </footer>
+            </div>
+
+            <!-- PROJECTS VIEW -->
+            <div id="projects-view" class="view-section">
+                <section class="section reveal">
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-subtitle">Here are some projects from my journey.</p>
+
+                    <div class="projects-grid">
+                        <div class="project-card reveal" data-section="motherly-detail">
+                            <div class="project-card-image">
+                                <img src="projects/motherly/motherly main.png" alt="Motherly Project" class="project-card-img" loading="lazy" decoding="async">
+                                <div class="project-overlay">
+                                    <h3>Motherly - Maternal Health Platform</h3>
+                                    <p>Motherly is an all-in-one maternal care platform that simplifies pregnancy, childbirth, and early parenting with trusted healthcare services in one place.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card reveal" data-section="lead101-detail">
+                            <div class="project-card-image">
+                                <img src="projects/lead101/lead 101 main.png" alt="Lead 101 Project" class="project-card-img" loading="lazy" decoding="async">
+                                <div class="project-overlay">
+                                    <h3>Lead 101 - CRM web application</h3>
+                                    <p>Lead101 is a modern admissions CRM that streamlines student enquiries, admissions, and team collaboration through one intuitive platform.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card reveal" data-section="axle-detail">
+                            <div class="project-card-image">
+                                <img src="projects/axle/axlebanner.png" alt="Axle Project" class="project-card-img" loading="lazy" decoding="async">
+                                <div class="project-overlay">
+                                    <h3>AXLE · Roadside Assistance Platform</h3>
+                                    <p>AXLE is a mobile platform that instantly connects stranded drivers with nearby verified mechanics, making roadside assistance faster, safer, and stress-free.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+                
+                <footer class="footer minimal-footer">
+                    <p class="footer-copy">© 2026 Chaitanya Nanneboina</p>
+                </footer>
+            </div>
+
+            <!-- ABOUT VIEW -->
+            <div id="about-view" class="view-section">
+                <section class="section reveal">
+                    <h2 class="section-title">About</h2>
+
+                    <div class="about-intro">
+                        <div class="about-photo">
+                            <img src="about section/profile.jpg" alt="Chaitanya" class="about-img" loading="lazy" decoding="async">
+                        </div>
+                        <div class="about-greeting">
+                            <h2 class="greeting-hello">Hello there, I'm <span class="highlight-name">Chaitanya<svg class="doodle-underline" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 5 Q 25 12 50 5 T 100 5" stroke="var(--accent-color)" stroke-width="3" fill="transparent" stroke-linecap="round"/></svg></span>,</h2>
+                            <p class="greeting-subtitle">I am a BTech Computer Science and Engineering graduate.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <p>Although I come from a technical background, I've always been drawn to creativity and the challenge of building products that genuinely improve people's experiences. That's what led me to UI/UX design, where I found the perfect balance between technology, creativity, and user satisfaction.</p>
+                        <p>I started by learning design principles, practicing through self-initiated projects, and designing screens to strengthen my skills. Over time, this passion evolved into working on real-world products, where I designed user experiences for CRM and SaaS-based applications, focusing on usability, accessibility, and solving real user problems.</p>
+                        <p>When I'm not designing, you'll find me exploring new design tools, keeping up with emerging technologies, or learning new ways to improve my craft.</p>
+                    </div>
+                </section>
+                
+                <footer class="footer minimal-footer">
+                    <p class="footer-copy">© 2026 Chaitanya Nanneboina</p>
+                </footer>
+            </div>
+
+
+            <!-- PROJECT DETAIL VIEW — MOTHERLY -->
+            <div id="motherly-detail-view" class="view-section">
+                <section class="section project-view-detail reveal">
+
+                    <!-- Back link -->
+                    <a href="#projects" class="back-link btn-back" data-section="projects">← Back to Projects</a>
+
+                    <!-- ── PROJECT HEADER ── -->
+                    <div class="project-view-header">
+                        <div class="project-view-header-text">
+                            <h1 class="project-view-title">Motherly</h1>
+                            <p class="project-view-subtitle">A Complete Maternal Care Platform for Pregnancy, Parenthood &amp; Early Childcare</p>
+                        </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.mothrly"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-view-live-btn">
+                            Live App
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- ── SECTION 1 · HERO IMAGE ── -->
+                    <div class="project-view-hero-img reveal">
+                        <img src="projects/motherly/motherly1.jpg" alt="Motherly App Hero" loading="eager" decoding="async">
+                    </div>
+
+                    <!-- ── SECTION 2 · ABOUT THE PRODUCT ── -->
+                    <div class="project-view-section project-view-about reveal">
+                        <div class="project-view-img-wrap">
+                            <img src="projects/motherly/motherly2.jpg" alt="Motherly About" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-view-text-wrap">
+                            <h2 class="project-view-section-heading">About the Product</h2>
+                            <p>Motherly is an all-in-one maternal care platform designed to support parents throughout pregnancy, childbirth, and early parenting. The platform brings together trusted healthcare services including doctor consultations, nanny hiring, doula support, pediatric care, prenatal yoga, and baby growth tracking into one seamless digital experience.</p>
+                            <p>Rather than switching between multiple apps and providers, parents can discover, book, and manage essential care services from a single intuitive interface.</p>
+                        </div>
+                    </div>
+
+                    <!-- ── SECTION 3 · BUILT AROUND EVERYDAY CARE ── -->
+                    <div class="project-view-section project-view-care project-view-reverse reveal">
+                        <div class="project-view-text-wrap">
+                            <h2 class="project-view-section-heading">Built Around Everyday Care</h2>
+                            <p>Motherly was designed with the belief that quality maternal care should be simple, connected, and always within reach.</p>
+                            <p>Every feature is thoughtfully organized to reduce stress, streamline decision-making, and help parents focus on what truly matters.</p>
+                            <div class="project-view-chips">
+                                <span class="project-view-chip">Doctor Consultations</span>
+                                <span class="project-view-chip">Nanny Hiring</span>
+                                <span class="project-view-chip">Doula Support</span>
+                                <span class="project-view-chip">Pediatric Care</span>
+                                <span class="project-view-chip">Prenatal Yoga</span>
+                                <span class="project-view-chip">Baby Growth Tracking</span>
+                            </div>
+                        </div>
+                        <div class="project-view-img-wrap">
+                            <img src="projects/motherly/motherly3.jpg" alt="Motherly Features" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                </section>
+
+                <footer class="footer minimal-footer">
+                    <p class="footer-copy">© 2026 Chaitanya Nanneboina</p>
+                </footer>
+            </div>
+
+<div id="lead101-detail-view" class="view-section">
+                <section class="section project-view-detail reveal">
+
+                    <!-- Back link -->
+                    <a href="#projects" class="back-link btn-back" data-section="projects">← Back to Projects</a>
+
+                    <!-- ── PROJECT HEADER ── -->
+                    <div class="project-view-header">
+                        <div class="project-view-header-text">
+                            <h1 class="project-view-title">Lead 101</h1>
+                            <p class="project-view-subtitle">A modern admissions CRM that streamlines student enquiries, admissions, and team collaboration.</p>
+                        </div>
+                        <a href="#"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-view-live-btn">
+                            Live App
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- ── SECTION 1 · HERO IMAGE ── -->
+                    <div class="project-view-hero-img reveal">
+                        <img src="projects/lead101/lead1011.avif" alt="Motherly App Hero" loading="eager" decoding="async">
+                    </div>
+
+                    <!-- ── SECTION 2 · ABOUT THE PRODUCT ── -->
+                    <div class="project-view-section project-view-about reveal">
+                        <div class="project-view-img-wrap">
+                            <img src="projects/lead101/lead1012.avif" alt="Motherly About" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-view-text-wrap">
+                            <h2 class="project-view-section-heading">About the Product</h2>
+                            <p>Lead101 is a comprehensive CRM built specifically for educational institutions to manage their admissions process from enquiry to enrollment. It provides powerful tools for lead tracking, automated follow-ups, team collaboration, and performance analytics, ensuring no student enquiry falls through the cracks.</p>
+                            <p>With an intuitive dashboard and customizable workflows, admissions teams can work more efficiently and improve their conversion rates significantly.</p>
+                        </div>
+                    </div>
+
+                    <!-- ── SECTION 3 · BUILT AROUND EVERYDAY CARE ── -->
+                    <div class="project-view-section project-view-care project-view-reverse reveal">
+                        <div class="project-view-text-wrap">
+                            <h2 class="project-view-section-heading">Streamlining Admissions Workflows</h2>
+                            <p>Lead101 was designed with the understanding that admissions teams need a fast, reliable, and organized way to manage prospective students.</p>
+                            <p>By automating routine tasks and centralizing communication, the platform empowers counselors to focus on building relationships with students.</p>
+                            <div class="project-view-chips">
+                                <span class="project-view-chip">Lead Tracking</span>
+                                <span class="project-view-chip">Automated Follow-ups</span>
+                                <span class="project-view-chip">Team Collaboration</span>
+                                <span class="project-view-chip">Analytics Dashboard</span>
+                                <span class="project-view-chip">Custom Workflows</span>
+                                <span class="project-view-chip">Role Management</span>
+                            </div>
+                        </div>
+                        <div class="project-view-img-wrap">
+                            <img src="projects/lead101/lead1013.png" alt="Motherly Features" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                </section>
+
+                <footer class="footer minimal-footer">
+                    <p class="footer-copy">© 2026 Chaitanya Nanneboina</p>
+                </footer>
+            </div>
+
+            <!-- AXLE DETAIL VIEW -->
+            <div id="axle-detail-view" class="view-section">
+                <section class="section project-view-detail reveal">
+
+                    <!-- Back link -->
+                    <a href="#projects" class="back-link btn-back" data-section="projects">← Back to Projects</a>
+
+                    <!-- ── PROJECT HEADER ── -->
+                    <div class="project-view-header">
+                        <div class="project-view-header-text">
+                            <h1 class="project-view-title">AXLE</h1>
+                            <p class="project-view-subtitle">A smart roadside assistance platform that helps drivers quickly find trusted mechanics, request support, and track services in real time.</p>
+                        </div>
+                    </div>
+
+                    <!-- ── SECTION 1 · HERO IMAGE ── -->
+                    <div class="project-view-hero-img reveal">
+                        <img src="projects/axle/axlemain.png" alt="Axle App Hero" loading="eager" decoding="async">
+                    </div>
+
+                    <!-- ── SECTION 2 · ABOUT THE PRODUCT ── -->
+                    <div class="project-view-section project-view-about reveal">
+                        <div class="project-view-img-wrap">
+                            <img src="projects/axle/axle1.png" alt="Axle About" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-view-text-wrap">
+                            <h2 class="project-view-section-heading">About the Product</h2>
+                            <p>AXLE is a modern roadside assistance platform built to simplify how drivers receive help during unexpected vehicle emergencies. Whether it's a flat tire, battery failure, engine trouble, fuel delivery, or towing assistance, the platform enables users to quickly connect with trusted mechanics based on their real-time location.</p>
+                            <p>The application offers an intuitive experience that allows users to request assistance within seconds, monitor mechanic arrival through live tracking, communicate directly with service providers, and receive timely updates throughout the entire process.</p>
+                        </div>
+                    </div>
+
+                    <!-- ── SECTION 3 · SMART ROADSIDE ASSISTANCE ── -->
+                    <div class="project-view-section project-view-care project-view-reverse reveal">
+                        <div class="project-view-text-wrap">
+                            <h2 class="project-view-section-heading">Smart Roadside Assistance Experience</h2>
+                            <p>AXLE transforms the traditional roadside assistance process into a seamless digital experience by connecting stranded drivers with nearby verified mechanics in real time. Instead of searching for local garages or waiting for unreliable support, users can request professional help instantly through a simple and intuitive interface.</p>
+                            <div class="project-view-chips">
+                                <span class="project-view-chip">Nearby Verified Mechanics</span>
+                                <span class="project-view-chip">Live Location Tracking</span>
+                                <span class="project-view-chip">Emergency Roadside Support</span>
+                                <span class="project-view-chip">Instant Service Requests</span>
+                                <span class="project-view-chip">Real-Time Status Updates</span>
+                                <span class="project-view-chip">Secure In-App Communication</span>
+                            </div>
+                        </div>
+                        <div class="project-view-img-wrap">
+                            <img src="projects/axle/axle2.png" alt="Axle Features" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                </section>
+
+                <footer class="footer minimal-footer">
+                    <p class="footer-copy">© 2026 Chaitanya Nanneboina</p>
+                </footer>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="playground.js"></script>
+</body>
+</html>
