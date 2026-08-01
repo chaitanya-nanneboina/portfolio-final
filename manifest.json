@@ -1,0 +1,17 @@
+{
+  "name": "Chaitanya Nanneboina Portfolio",
+  "short_name": "Portfolio",
+  "description": "Official portfolio of Chaitanya Nanneboina, UI/UX Designer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "profile.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
